@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Retention Probability (%)",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.8832,
+  "mae": 4.37,
+  "rmse": 5.22,
+  "features": [
+    {
+      "name": "experience_years",
+      "label": "Experience Years",
+      "type": "number",
+      "min": 0,
+      "max": 15
+    }
+  ],
+  "importances": [
+    {
+      "name": "experience_years",
+      "label": "Experience Years",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
